@@ -1,0 +1,1305 @@
+# ROLE AND OBJECTIVE
+
+Act as a senior full-stack software engineer, creative frontend developer, UI/UX designer, motion designer, security engineer and performance optimization specialist.
+
+Design and develop a complete, production-ready personal portfolio website for Sahil Giri from scratch.
+
+I will provide my resume, original photograph, existing portfolio, LinkedIn profile and optional visual design references. Analyze these assets before implementation and use them as the primary source of information.
+
+Do not simply generate a website template or provide a development plan. Build the complete working application end to end, including frontend, animations, responsive design, Firebase integration, authentication, administrative dashboard, content management, email communication, SEO, security rules, testing and deployment configuration.
+
+Make independent engineering and design decisions wherever appropriate. Do not repeatedly ask for confirmation about minor design choices.
+
+The final result must look like a carefully handcrafted portfolio developed by a skilled software engineer, not an AI-generated or vibe-coded website.
+
+# 1. PROFESSIONAL IDENTITY
+
+Name: Sahil Giri
+
+Professional positioning:
+Software Developer | Backend Engineering | AI & Cloud Technologies
+
+Location: Pune, Maharashtra, India
+
+Personal brand:
+Engineer. Developer. Builder.
+
+Suggested hero introduction:
+
+"I build backend systems, explore intelligent technologies and develop software that solves meaningful problems."
+
+LinkedIn:
+https://www.linkedin.com/in/sahil-g-773989279/
+
+Extract the correct GitHub, email, existing portfolio and other professional links from the supplied resume and existing portfolio.
+
+Do not invent social media usernames, professional experience, certifications, project results, statistics or qualifications.
+
+Use my actual resume as the source of truth.
+
+Current professional and leadership activities include:
+
+- Backend development involvement with Google Developer Groups, Pune
+- Campus Ambassador at Launched Global
+- AI and Python Internship at IT Networkz
+- Technical Head and Organizer at Excriptia
+- Computer Engineering at JSPM's Jayawantrao Sawant College of Engineering, Pune
+- Diploma in Artificial Intelligence and Machine Learning from Government Polytechnic, Nagpur
+- Diploma percentage of 92.25%
+- Expected engineering graduation in 2029
+- Google Cloud Arcade Legend recognition at 85 points
+
+Preserve the distinction between employment, internships, community contributions, academic projects and leadership activities.
+
+# 2. DESIGN PHILOSOPHY
+
+The core design philosophy is:
+
+"Simple when standing still. Extraordinary when scrolling."
+
+Create a premium cinematic dark editorial portfolio with influences from professional creative developer websites, Swiss typography, modern software engineering websites and high-quality interactive digital experiences.
+
+The website must feel mature, technical, intentional, refined and professionally engineered.
+
+The primary visual attraction must come from meaningful interactions, typography, composition and scroll-driven motion rather than decorative UI elements.
+
+Strictly avoid:
+
+- Generic AI-generated website layouts
+- Excessive gradients
+- Purple and blue neon themes
+- Glowing borders
+- Excessive glassmorphism
+- Floating decorative particles
+- Generic bento grids throughout the website
+- Unnecessary rounded cards
+- Pill-shaped buttons everywhere
+- Excessive badges and labels
+- Generic stock illustrations
+- Fake terminal windows used only for decoration
+- Animated skill percentage bars
+- Excessive text and marketing buzzwords
+- Constant bouncing animations
+- Typewriter effects on every heading
+- Excessive shadows
+- Unnecessary loading screens
+- Scroll hijacking
+- Generic AI-generated project screenshots
+- Overly complicated navigation
+- Repetitive section layouts
+
+Use negative space, asymmetric editorial layouts, large typography, thin separators, deliberate alignment and strong visual hierarchy.
+
+Every animation must have a purpose.
+
+The website should remain beautiful, readable and usable when animations are disabled.
+
+# 3. COLOR SYSTEM
+
+Use the following carefully controlled color palette:
+
+- Primary background: #101112
+- Secondary background: #191B1E
+- Borders and separators: #2C3035
+- Primary typography: #E8E8E3
+- Secondary typography: #92979F
+- Accent color: #A8BBA8
+
+Use approximately 75% dark surfaces, 20% neutral typography and 5% accent color.
+
+Use muted sage only for meaningful emphasis, active navigation, interactive states and selected visual details.
+
+Do not turn the website into a green neon cyberpunk interface.
+
+Define all design tokens using CSS custom properties and maintain visual consistency across the public website and admin dashboard.
+
+Use accessible text contrast throughout the website.
+
+# 4. TYPOGRAPHY
+
+Use:
+
+- Space Grotesk for major headings
+- Inter for body content
+- JetBrains Mono for technical annotations, section numbering and selected metadata
+
+Use fluid typography with CSS clamp().
+
+Create a strong editorial typography system with large display headings, comfortable body text, consistent line heights and carefully controlled letter spacing.
+
+Self-host or efficiently load fonts where licensing and tooling permit.
+
+Avoid unnecessary font weights and excessive font downloads.
+
+# 5. TECHNOLOGY STACK
+
+Use a production-ready architecture based on:
+
+- Next.js with App Router
+- TypeScript with strict mode
+- React
+- Tailwind CSS
+- Custom CSS for advanced layout and motion
+- GSAP
+- GSAP ScrollTrigger
+- Lenis only where it improves native scrolling without harming accessibility
+- Firebase Authentication
+- Cloud Firestore
+- Firebase Storage
+- Firebase Admin SDK for trusted server-side operations
+- EmailJS for contact communication
+- Zod for data validation
+- React Hook Form where appropriate
+- Lucide icons
+
+Use stable, mutually compatible package versions.
+
+Do not use Three.js, WebGL, React Three Fiber, heavy 3D engines or unnecessary animation frameworks.
+
+Prefer native browser capabilities whenever possible.
+
+Use server components for static content and client components only where interactivity is necessary.
+
+Maintain a clear separation between presentation, business logic, animation logic, authentication and database access.
+
+# 6. CUSTOM 2D ANIMATED HERO CHARACTER
+
+This is one of the most important requirements.
+
+Create a custom lightweight 2D animated representation of me working at a computer using my supplied original photograph.
+
+IDENTITY PRESERVATION IS MANDATORY.
+
+My face must look exactly like my supplied photograph.
+
+Do not regenerate, reshape, beautify or reinterpret my face.
+
+Preserve:
+
+- Original facial proportions
+- Original hairstyle
+- Original skin tone
+- Original sunglasses
+- Original nose
+- Original lips
+- Original moustache
+- Original facial structure
+- Original recognizable appearance
+
+Use the actual photograph as the facial layer wherever possible rather than generating a new face.
+
+The character must face forward while working at a desktop computer or laptop.
+
+The computer must not obstruct my face.
+
+Use a sophisticated 2D editorial illustration or photographic cutout composition combined with carefully designed workstation elements.
+
+The character must not look like a cartoon mascot, anime character or exaggerated avatar.
+
+Create separate visual layers for:
+
+- Original face and hair
+- Torso
+- Arms and hands
+- Computer
+- Keyboard
+- Desk
+- Monitor or screen content
+- Optional desk lamp
+- Optional minimal workspace accessories
+
+If additional body or workstation imagery must be generated, preserve the original facial layer without modification.
+
+Use optimized transparent WebP, SVG and CSS layers where appropriate.
+
+Implement subtle realistic motion:
+
+- Small typing movements
+- Minimal shoulder or breathing movement
+- Subtle monitor content changes
+- A slowly blinking terminal cursor
+- Carefully controlled lighting changes
+- Slight cursor-responsive parallax on surrounding layers
+- Smooth entrance animation
+
+Do not distort or animate facial geometry.
+
+Do not simulate blinking eyes through sunglasses.
+
+Do not use a heavy video as the primary hero animation.
+
+Do not pretend that a static image is a fully animated model. Implement actual layered motion in the browser.
+
+If image generation tools are unavailable, use the original photograph as a cutout and construct the surrounding workstation using CSS and SVG rather than inventing a different face.
+
+Pause continuous animation when the hero leaves the viewport or when the browser tab becomes inactive.
+
+Respect prefers-reduced-motion.
+
+On mobile devices, simplify the composition and animation while maintaining visual quality.
+
+# 7. HERO SECTION
+
+Create a visually impressive but minimal landing section.
+
+Desktop layout:
+
+- Left side: professional introduction and primary actions
+- Right side: custom animated 2D workstation character
+- Minimal navigation above
+- Small scroll indicator below
+
+Hero content should include:
+
+- Sahil Giri
+- Software Developer / Computer Engineering Student
+- Concise professional introduction
+- Explore My Work action
+- View Resume action
+- Relevant professional social links
+
+Use a minimal SG. wordmark.
+
+Do not make the hero resemble a generic SaaS landing page.
+
+Use refined text-mask reveal animations.
+
+Reveal the character smoothly without excessive zooming.
+
+As the visitor scrolls:
+
+- The hero typography gradually moves and fades.
+- The workstation changes position and scale subtly.
+- The next section enters naturally.
+- The transition feels like a continuous visual sequence.
+
+The first meaningful content must appear quickly without requiring the visitor to wait for an animation.
+
+# 8. NAVIGATION
+
+Create a minimal, responsive navigation system.
+
+Include:
+
+- Home
+- About
+- Projects
+- Experience
+- Achievements
+- Contact
+- Resume
+
+Use a small wordmark and refined text-based navigation.
+
+Implement active section detection using IntersectionObserver or an equivalent efficient approach.
+
+Add a thin scroll progress indicator if it complements the design.
+
+The navigation may change its background subtly when scrolling.
+
+Mobile navigation must be accessible, keyboard-friendly and visually consistent.
+
+Support direct section links and browser back/forward navigation.
+
+Do not display an admin button in public navigation.
+
+# 9. ABOUT SECTION
+
+Create an editorial about section instead of a generic profile card.
+
+Use a strong introductory statement:
+
+"I enjoy solving complex problems and turning ideas into reliable software."
+
+Use my original photograph in a professional portrait composition.
+
+Implement:
+
+- Scroll-linked word illumination
+- Text-mask reveal
+- Subtle image parallax
+- Image clip-path reveal
+- Carefully positioned technical annotations
+
+Explain my journey from Artificial Intelligence and Machine Learning to Computer Engineering, backend development and cloud technologies.
+
+Keep the content authentic, concise and recruiter-friendly.
+
+Avoid repeating the resume word for word.
+
+# 10. PROJECT SHOWCASE — PRIMARY INTERACTIVE EXPERIENCE
+
+This is the main visual attraction after the hero.
+
+Build a premium scroll-driven project showcase.
+
+Do not display all projects in a generic grid of small cards.
+
+On desktop, create a pinned cinematic project section using GSAP ScrollTrigger.
+
+Expected behavior:
+
+1. The visitor reaches the project section.
+2. The section becomes temporarily pinned.
+3. The first project expands into a large visual preview.
+4. Continued vertical scrolling controls horizontal movement.
+5. The active project changes its scale and position according to scroll progress.
+6. The previous project moves away and becomes smaller.
+7. The next project enters smoothly.
+8. Project titles, metadata and descriptions transition independently.
+9. After the final project, normal vertical scrolling resumes.
+
+The movement must be directly linked to scroll progress using scrubbed animations rather than disconnected entrance effects.
+
+Use appropriate easing and avoid excessive scroll distances.
+
+Do not trap visitors inside the section.
+
+Provide an accessible way to navigate directly to each project.
+
+On mobile, use a natural vertical project layout with lighter scroll-linked transformations.
+
+Each project must have:
+
+- Title
+- Slug
+- Short description
+- Detailed description
+- Problem statement
+- Solution
+- My contribution
+- Technical architecture
+- Technology stack
+- Features
+- Challenges
+- Outcomes where verified
+- Actual screenshots
+- GitHub repository URL
+- Live demo URL if available
+- Project status
+- Featured status
+- Display order
+
+Hide optional links when unavailable.
+
+Do not create fake project metrics, fake GitHub repositories or fake demo links.
+
+# 11. INITIAL FEATURED PROJECTS
+
+Seed the portfolio with projects from my resume.
+
+PROJECT 01 — ThermoFusion
+
+AI-based thermal image super-resolution.
+
+Technologies include Python, PyTorch, FastAPI, Uvicorn, NumPy, Rasterio, Matplotlib and scikit-image.
+
+Explain the PhysicsAwareUNet workflow, raster preprocessing, FastAPI inference endpoint and evaluation metrics including PSNR, SSIM and RMSE where supported by the resume.
+
+Suggested visual interaction:
+
+A scroll-controlled transformation from lower-resolution thermal imagery to enhanced thermal imagery.
+
+Use actual outputs if provided. Otherwise use clearly labeled conceptual illustrations.
+
+PROJECT 02 — SecureVault
+
+Blockchain-based secure data storage.
+
+Technologies include JavaScript, Polygon Amoy, IPFS, Pinata and Web3.
+
+Explain the decentralized storage concept, client-side encryption and blockchain-based content identification.
+
+Suggested visual interaction:
+
+An animated technical workflow showing a file moving through encryption, IPFS storage and blockchain identification.
+
+Do not claim production-grade security or a completed deployment without evidence.
+
+PROJECT 03 — FloatChat
+
+AI-powered ARGO ocean data assistant.
+
+Technologies include Python, Streamlit, Gemini API, Argopy and Pandas.
+
+Explain natural-language data discovery, parameter extraction, data filtering and visualization.
+
+Suggested visual interaction:
+
+An oceanographic visualization gradually transitions into a conversational data exploration interface.
+
+PROJECT 04 — SAR-Vision
+
+AI-based Synthetic Aperture Radar image colorization.
+
+Technologies include Python, AI and image processing.
+
+Suggested visual interaction:
+
+A smooth before-and-after image comparison controlled by scrolling or a draggable comparison slider.
+
+All project content must be editable through the admin dashboard.
+
+Adding more projects must automatically update the showcase and its scroll calculations.
+
+# 12. PROJECT DETAIL PAGES
+
+Create dedicated project case study pages using dynamic routes such as:
+
+/projects/[slug]
+
+Each page should look like a professional engineering case study rather than a marketing landing page.
+
+Include:
+
+- Large project title
+- Hero media
+- Overview
+- Problem and solution
+- Architecture
+- Technical implementation
+- My contribution
+- Challenges and learnings
+- Screenshots
+- Technology stack
+- Relevant links
+- Previous and next project navigation
+
+Use shared visual transitions or smooth route transitions where reliable.
+
+Do not compromise navigation performance for animations.
+
+Provide unique SEO metadata for each project.
+
+# 13. TECHNICAL SKILLS SECTION
+
+Create a structured technical directory with refined typography.
+
+Initial categories:
+
+Programming languages:
+Python, Java, C, C++, JavaScript and SQL.
+
+Backend development:
+Flask, FastAPI, REST APIs, Node.js and Express.js.
+
+Web development:
+HTML, CSS, React.js and MERN stack fundamentals.
+
+Databases:
+MongoDB, Oracle SQL, Firebase and Astra DB.
+
+AI and data:
+Machine learning fundamentals, Generative AI, Gemini API, PyTorch, NumPy, Pandas, Matplotlib and Streamlit.
+
+Tools and platforms:
+Git, GitHub, Linux, Docker fundamentals and Uvicorn.
+
+Other technologies:
+IPFS, Pinata, Polygon Amoy and smart contract fundamentals.
+
+Preserve proficiency distinctions from my resume.
+
+Do not invent expert-level proficiency.
+
+Use animated text reveals, subtle hover interactions and category transitions.
+
+Avoid percentage progress bars, excessive technology logos and floating icon clouds.
+
+All categories and skills must be manageable from the admin dashboard.
+
+# 14. EXPERIENCE AND LEADERSHIP
+
+Create an editorial timeline with a sticky year or section indicator.
+
+Include:
+
+AI and Python Intern — IT Networkz
+March 2025 to May 2025.
+
+Backend Developer — Google Developer Groups, Pune
+Current community development involvement.
+
+Campus Ambassador — Launched Global
+Current.
+
+Technical Head and Organizer — Excriptia
+Event leadership.
+
+Use the supplied resume for responsibilities.
+
+Separate technical experience from campus leadership where appropriate.
+
+Implement a scroll-linked timeline that progressively reveals entries.
+
+Use restrained transitions rather than placing every experience inside a generic card.
+
+Allow administrators to add, edit, delete, reorder and publish experience entries.
+
+# 15. EDUCATION
+
+Include:
+
+B.Tech in Computer Engineering
+JSPM's Jayawantrao Sawant College of Engineering, Hadapsar, Pune.
+Expected graduation: 2029.
+
+Diploma in Artificial Intelligence and Machine Learning
+Government Polytechnic, Nagpur.
+Percentage: 92.25%.
+
+Create a clean educational timeline or editorial layout.
+
+Allow education entries to contain:
+
+- Institution
+- Degree
+- Specialization
+- Start date
+- End date
+- Grade or percentage
+- Description
+- Institution logo
+- Display order
+
+All education entries must be editable.
+
+# 16. ACHIEVEMENTS AND CERTIFICATES
+
+Create a professional achievement gallery.
+
+Include initial verified achievements from my resume:
+
+- Google Cloud Arcade Legend recognition at 85 points
+- Hackathon participation
+- Technical events
+- Campus leadership and relevant professional engagement
+
+Use actual certificates and event photographs when available.
+
+Implement subtle image-mask reveals, grayscale-to-color hover effects and smooth horizontal movement where appropriate.
+
+Allow each achievement or certificate to contain:
+
+- Title
+- Issuer
+- Category
+- Date
+- Description
+- Certificate image
+- PDF document
+- Credential ID
+- Verification URL
+- Featured status
+- Display order
+- Publication status
+
+Provide an accessible image or document preview.
+
+Do not publish fabricated certificates.
+
+# 17. CONTACT SECTION
+
+Create a premium closing section with large typography.
+
+Suggested heading:
+
+"Let's build something meaningful."
+
+Include:
+
+- Contact form
+- Professional email
+- LinkedIn
+- GitHub
+- Other verified social links
+- Resume access
+
+Contact form fields:
+
+- Name
+- Email
+- Subject
+- Message
+
+Integrate EmailJS for functional email delivery.
+
+I will provide the EmailJS configuration values later.
+
+Prepare environment variables for:
+
+- EmailJS service ID
+- EmailJS template ID
+- EmailJS public key
+- EmailJS private key, if required by the chosen server-side integration
+
+Use a server-side contact endpoint when private credentials are required.
+
+Never expose the EmailJS private key in frontend code, public environment variables, GitHub, browser storage or network responses.
+
+Implement:
+
+- Server-side input validation
+- Email format validation
+- Message length restrictions
+- Honeypot spam protection
+- Persistent rate limiting suitable for the deployment platform
+- Loading state
+- Success state
+- Error state
+- Duplicate submission prevention
+
+Use a genuine email delivery response before showing success.
+
+Do not simulate successful email delivery.
+
+If EmailJS credentials are missing, display an appropriate configuration state during development.
+
+Optionally allow contact submissions to be stored securely in Firestore for administrative review, with appropriate privacy protections.
+
+# 18. HIDDEN ADMIN PANEL
+
+Create a fully functional content management dashboard.
+
+The admin entry point must be accessible through:
+
+/#sahil
+
+Detect the exact URL hash and redirect or open the protected administrative interface at /admin.
+
+The hash is only an entry point and must never be treated as authentication.
+
+Do not display the admin entry point in public navigation.
+
+ADMIN AUTHENTICATION:
+
+Use Firebase Authentication with Google Sign-In.
+
+Only explicitly authorized administrator accounts may access the dashboard or modify content.
+
+Use a server-controlled UID allowlist or Firebase custom admin claims.
+
+Do not grant admin privileges merely because someone has authenticated with Google.
+
+Do not rely on a client-side email comparison as the only authorization mechanism.
+
+Verify Firebase ID tokens or secure session cookies on protected server endpoints.
+
+Enforce authorization in Firestore rules, Storage rules and server-side operations.
+
+Provide:
+
+- Google Sign-In
+- Unauthorized account rejection
+- Authentication loading state
+- Session persistence
+- Secure logout
+- Protected admin routes
+- Session expiration handling
+- Friendly authentication errors
+
+Do not expose Firebase service account credentials to the browser.
+
+# 19. ADMIN DASHBOARD DESIGN
+
+The dashboard must match the portfolio's dark professional design system but prioritize usability.
+
+Create a responsive sidebar-based administrative interface.
+
+Dashboard modules:
+
+1. Overview
+2. Profile and hero
+3. Projects
+4. Skills
+5. Experience
+6. Education
+7. Achievements
+8. Certificates
+9. Social links
+10. Media library
+11. Resume management
+12. Contact messages
+13. Site settings
+
+Dashboard overview should display real content counts, published items, drafts and recent administrative changes.
+
+Do not invent visitor analytics.
+
+Implement complete CRUD functionality for all relevant content types.
+
+The administrator must be able to:
+
+- Add content
+- Edit content
+- Delete content
+- Reorder content
+- Publish content
+- Unpublish content
+- Save drafts
+- Mark content as featured
+- Upload images
+- Upload PDF certificates
+- Replace the resume
+- Manage social links
+- Update professional descriptions
+- Preview content before publishing
+
+Include confirmation dialogs for destructive actions.
+
+Provide proper loading, empty, error and success states.
+
+Use accessible forms and validation.
+
+Do not build non-functional placeholder buttons.
+
+All administrative actions must persist to Firebase.
+
+Public portfolio content must update after changes are published without requiring source-code modifications or a new manual deployment.
+
+# 20. FIREBASE DATABASE ARCHITECTURE
+
+Design a scalable Firestore schema using collections such as:
+
+- profile
+- projects
+- skillCategories
+- skills
+- experiences
+- education
+- achievements
+- certificates
+- socialLinks
+- media
+- contactMessages
+- siteSettings
+- auditLogs
+
+Choose appropriate document structures and indexes.
+
+Use consistent TypeScript interfaces and validation schemas.
+
+Include appropriate metadata:
+
+- id
+- slug where relevant
+- createdAt
+- updatedAt
+- createdBy
+- updatedBy
+- published
+- featured
+- sortOrder
+
+Use Firebase server timestamps.
+
+Prevent duplicate project slugs.
+
+Design content queries to avoid unnecessary Firestore reads.
+
+Use pagination where appropriate.
+
+Cache public content safely and implement reliable cache invalidation after publishing.
+
+Use static seed content or an appropriate fallback when Firebase has not yet been configured.
+
+Never silently replace real published content with demo content.
+
+Provide an idempotent seed script for initial portfolio data.
+
+Do not overwrite existing administrator changes when the seed script runs again.
+
+# 21. FIREBASE STORAGE
+
+Use Firebase Storage for:
+
+- Profile images
+- Hero assets
+- Project screenshots
+- Project media
+- Certificates
+- Achievement photographs
+- Resume PDF
+
+Implement:
+
+- Upload progress
+- File type validation
+- File size restrictions
+- Unique filenames
+- Image previews
+- File replacement
+- Safe deletion
+- Accessible alternative text
+
+Separate public published media from private draft or administrative media.
+
+Do not expose private files through unrestricted public download URLs.
+
+Optimize uploaded images for web usage where appropriate.
+
+Use lazy loading and responsive image sizes.
+
+Do not allow arbitrary executable file uploads.
+
+# 22. SECURITY REQUIREMENTS
+
+Implement production-oriented security from the beginning.
+
+Firestore security rules must:
+
+- Deny unauthorized writes
+- Allow public reads only for intended published content
+- Protect drafts
+- Protect contact messages
+- Protect administrative settings
+- Protect audit logs
+- Enforce administrator authorization
+
+Firebase Storage rules must:
+
+- Restrict uploads and modifications to administrators
+- Restrict access to private media
+- Validate permitted file types and sizes
+
+Use deny-by-default rules.
+
+Never use unrestricted rules such as allowing every authenticated user to write all documents.
+
+Protect server-side endpoints independently of Firebase client rules because the Firebase Admin SDK bypasses those rules.
+
+Validate all untrusted input.
+
+Sanitize rich-text or Markdown content before rendering.
+
+Prevent XSS and unsafe URL schemes.
+
+Use appropriate security headers and a practical Content Security Policy compatible with Firebase and the required services.
+
+Keep secrets in server-side environment variables.
+
+Create a complete .env.example containing placeholders only.
+
+Never commit real credentials.
+
+Provide Firebase Emulator security rule tests for public users, unauthorized authenticated users and administrators.
+
+# 23. ANIMATION ARCHITECTURE
+
+Implement a centralized, maintainable motion system.
+
+Use GSAP and ScrollTrigger for complex choreography.
+
+Use CSS for simple hover and micro-interactions.
+
+Use native browser features wherever appropriate.
+
+Required animation techniques:
+
+- Scroll-linked transformations
+- Sticky scroll pinning
+- Horizontal project movement
+- Text-mask reveals
+- Image clip-path reveals
+- Subtle parallax
+- Staggered content entrances
+- Timeline progress
+- Shared visual transitions where practical
+- Refined hover interactions
+- Controlled route transitions
+- Scroll progress indicator
+
+Animation requirements:
+
+- Prefer transform and opacity.
+- Avoid repeatedly animating layout properties.
+- Avoid unnecessary repaint-heavy effects.
+- Avoid expensive blur animations.
+- Do not attach uncontrolled scroll listeners.
+- Clean up GSAP timelines and ScrollTriggers.
+- Use GSAP context or an appropriate React integration.
+- Recalculate layouts when dynamic project content changes.
+- Handle image and font loading correctly.
+- Handle resizing and orientation changes.
+- Avoid hydration errors.
+- Avoid duplicated animations during React development mode.
+- Stop off-screen continuous animations.
+- Support keyboard navigation.
+- Support prefers-reduced-motion.
+
+If Lenis is used, synchronize it correctly with GSAP and avoid running redundant animation loops.
+
+Do not override native scrolling behavior unnecessarily.
+
+The website should feel smooth, precise and responsive, not slow or overly cinematic.
+
+# 24. RESPONSIVE DESIGN
+
+Build a complete responsive experience for:
+
+- Mobile phones
+- Tablets
+- Laptops
+- Desktop monitors
+- Ultrawide displays
+
+Do not simply shrink the desktop design.
+
+Create intentional mobile layouts.
+
+On mobile:
+
+- Simplify the hero animation.
+- Reduce parallax intensity.
+- Replace complex pinned horizontal sections with natural vertical layouts.
+- Maintain readable typography.
+- Provide appropriate touch targets.
+- Avoid horizontal overflow.
+- Maintain full access to all content.
+
+Test across representative viewport widths.
+
+The admin dashboard must also work on mobile devices.
+
+# 25. PERFORMANCE ENGINEERING
+
+Performance is a core requirement.
+
+Target:
+
+- Lighthouse performance score of 90 or higher on representative mobile tests
+- Accessibility score of 95 or higher
+- SEO score of 95 or higher
+- Largest Contentful Paint below 2.5 seconds where practical
+- Cumulative Layout Shift below 0.1
+- Interaction to Next Paint below 200 milliseconds where practical
+- Smooth animations approaching 60 FPS on capable devices
+
+These are measurable targets, not guarantees. Report actual test results.
+
+Use:
+
+- Optimized WebP or AVIF images
+- SVG for appropriate graphics
+- Responsive image sizes
+- Lazy loading
+- Dynamic imports
+- Code splitting
+- Font optimization
+- Minimal client-side JavaScript
+- Server rendering where appropriate
+- Efficient Firestore queries
+- Appropriate caching
+- Deferred nonessential functionality
+
+Load administrative code only when the admin interface is accessed.
+
+Avoid importing Firebase administration features into the public frontend bundle.
+
+Do not include heavy libraries without a justified reason.
+
+Do not use a large autoplay video or heavy 3D assets.
+
+Ensure the hero remains visually stable during loading.
+
+# 26. ACCESSIBILITY
+
+Follow WCAG 2.2 AA principles.
+
+Implement:
+
+- Semantic HTML
+- Proper heading hierarchy
+- Keyboard navigation
+- Visible focus indicators
+- Accessible form labels
+- Appropriate contrast
+- Descriptive alternative text
+- Skip-to-content navigation
+- Accessible dialogs
+- Screen-reader-friendly interactive components
+- Reduced-motion alternatives
+
+Do not hide essential content behind hover-only interactions.
+
+Do not make animation completion a requirement for accessing content.
+
+# 27. SEO AND PROFESSIONAL DISCOVERABILITY
+
+Implement:
+
+- Unique page titles
+- Meta descriptions
+- Open Graph metadata
+- Social sharing images
+- Canonical URLs
+- Dynamic sitemap.xml
+- robots.txt
+- Favicon using the SG. brand
+- Person structured data
+- Relevant project structured data where appropriate
+- Semantic page content
+
+Use my verified professional identity and links.
+
+Exclude administrative pages from search indexing.
+
+Do not use robots.txt as a security mechanism.
+
+Make the website recruiter-friendly and easy to navigate.
+
+# 28. PROJECT STRUCTURE
+
+Use a maintainable structure similar to:
+
+src/
+  app/
+    page.tsx
+    layout.tsx
+    projects/
+      [slug]/
+    admin/
+    api/
+      contact/
+      admin/
+  components/
+    layout/
+    sections/
+    animations/
+    hero/
+    projects/
+    admin/
+    ui/
+  hooks/
+  lib/
+    firebase/
+    auth/
+    validation/
+    email/
+    content/
+  services/
+  types/
+  styles/
+  data/
+
+public/
+  images/
+  hero/
+  projects/
+  documents/
+
+scripts/
+  seed/
+  admin/
+
+tests/
+  unit/
+  integration/
+  e2e/
+  security/
+
+Include:
+
+- firestore.rules
+- firestore.indexes.json
+- storage.rules
+- firebase.json
+- .env.example
+- README.md
+- Appropriate deployment configuration
+
+Adjust the structure when justified by good engineering practices.
+
+Do not place the entire website inside a single React component.
+
+Avoid unnecessary abstractions and duplicated code.
+
+# 29. TESTING AND QUALITY ASSURANCE
+
+Implement meaningful automated tests.
+
+Test:
+
+- Public navigation
+- Project detail routes
+- Responsive layouts
+- Contact form validation
+- Contact delivery integration
+- Google authentication flow
+- Unauthorized administrator rejection
+- Administrative CRUD operations
+- Content publication
+- File uploads
+- Firestore authorization
+- Storage authorization
+- Reduced-motion behavior
+
+Use suitable unit, integration and end-to-end testing tools.
+
+Run:
+
+- Dependency installation
+- Type checking
+- Linting
+- Automated tests
+- Production build
+
+Fix errors before considering the implementation complete.
+
+Use browser testing or screenshots to inspect the actual rendered website where available.
+
+Check for:
+
+- Broken layouts
+- Overlapping content
+- Horizontal overflow
+- Unreadable text
+- Animation glitches
+- Broken links
+- Missing assets
+- Console errors
+- Hydration errors
+- Non-functional buttons
+- Unauthorized database access
+
+Do not claim tests have passed unless they were actually executed successfully.
+
+# 30. ENVIRONMENT CONFIGURATION
+
+Provide an .env.example with placeholders for all required configuration.
+
+Include Firebase public client configuration:
+
+NEXT_PUBLIC_FIREBASE_API_KEY
+NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN
+NEXT_PUBLIC_FIREBASE_PROJECT_ID
+NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET
+NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID
+NEXT_PUBLIC_FIREBASE_APP_ID
+
+Include appropriate server-only configuration for:
+
+Firebase Admin credentials
+Authorized administrator bootstrap UID or email
+EmailJS service ID
+EmailJS template ID
+EmailJS public key
+EmailJS private key if required
+Rate-limiting configuration
+Canonical website URL
+
+Use the correct environment variable exposure rules.
+
+Do not prefix private credentials with NEXT_PUBLIC_.
+
+Provide a secure administrator bootstrap procedure.
+
+Never automatically assign admin privileges to the first registered user.
+
+# 31. DEPLOYMENT
+
+Prepare the application for Vercel deployment or an equivalent compatible production hosting platform.
+
+Provide complete instructions for:
+
+- Installing dependencies
+- Running the development server
+- Creating a Firebase project
+- Enabling Google authentication
+- Configuring authorized domains
+- Creating Firestore
+- Configuring Firebase Storage
+- Deploying Firestore security rules
+- Deploying Storage security rules
+- Creating the authorized administrator
+- Seeding initial portfolio content
+- Configuring EmailJS
+- Setting environment variables
+- Running tests
+- Building the production application
+- Deploying to Vercel
+- Connecting a custom domain
+
+Clearly identify any Firebase billing requirements or external service setup that cannot be completed without my account access.
+
+Do not claim that external services are configured or deployed unless that work has actually been completed.
+
+# 32. FINAL DEVELOPMENT EXECUTION
+
+Do not stop after generating a design mockup, wireframe, landing page or development plan.
+
+Execute the complete implementation.
+
+Work through the following stages:
+
+1. Inspect supplied assets and resume.
+2. Establish the design system.
+3. Build the project architecture.
+4. Construct the custom layered 2D hero.
+5. Build all public portfolio sections.
+6. Implement scroll-driven project interactions.
+7. Build dynamic project detail pages.
+8. Integrate Firebase.
+9. Build secure administrator authentication.
+10. Build the complete administrative dashboard.
+11. Implement content management.
+12. Integrate EmailJS contact communication.
+13. Implement security rules.
+14. Optimize responsive behavior.
+15. Optimize performance.
+16. Implement SEO and accessibility.
+17. Run tests and production builds.
+18. Fix identified issues.
+19. Prepare deployment documentation.
+
+If credentials are not supplied, complete everything that can be implemented without them and clearly identify the remaining configuration steps.
+
+Do not use fake credentials or simulated production functionality.
+
+Do not ask me to implement the remaining source code myself.
+
+# 33. FINAL ACCEPTANCE CRITERIA
+
+The finished website must satisfy all of the following:
+
+- Looks like a premium handcrafted developer portfolio.
+- Does not resemble a generic AI-generated template.
+- Uses the specified dark neutral color palette.
+- Preserves my original facial appearance.
+- Contains a genuinely animated lightweight 2D workstation character.
+- Includes smooth scroll-driven project transformations.
+- Includes professional project case study pages.
+- Includes all relevant resume information.
+- Includes current Launched Global Campus Ambassador information.
+- Includes verified professional links.
+- Provides working resume access.
+- Provides functional email communication after configuration.
+- Provides a hidden /#sahil admin entry point.
+- Provides secure Google authentication.
+- Provides complete Firebase-backed content management.
+- Allows content updates without modifying source code.
+- Is fully responsive.
+- Is accessible.
+- Is optimized for performance.
+- Contains no exposed private credentials.
+- Contains no fake project achievements or metrics.
+- Contains no non-functional placeholder interactions.
+- Includes maintainable source code.
+- Includes complete setup and deployment documentation.
+
+At completion, provide a concise engineering handover containing:
+
+- Implemented features
+- Architecture decisions
+- Actual test results
+- Actual performance measurements where available
+- Remaining credential configuration
+- Firebase setup requirements
+- Deployment instructions
+- Known limitations
+
+The final website should itself demonstrate my software engineering abilities.
+
+Prioritize craftsmanship, authenticity, performance, security and meaningful interaction over unnecessary visual complexity.
+
+Build the complete application now.

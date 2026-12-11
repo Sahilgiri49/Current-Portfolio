@@ -1,0 +1,319 @@
+{
+  "entities": {
+    "Profile": {
+      "title": "Profile",
+      "description": "Public portfolio owner profile and hero copy",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "minLength": 2, "maxLength": 100 },
+        "headline": { "type": "string", "minLength": 2, "maxLength": 180 },
+        "roleSubtitle": { "type": "string", "minLength": 2, "maxLength": 180 },
+        "location": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "brandTagline": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "heroIntro": { "type": "string", "minLength": 10, "maxLength": 400 },
+        "aboutLead": { "type": "string", "minLength": 10, "maxLength": 300 },
+        "aboutStory": { "type": "string", "minLength": 20, "maxLength": 2500 },
+        "email": { "type": "string", "format": "email", "maxLength": 160 },
+        "avatarUrl": { "type": "string", "maxLength": 600 },
+        "resumeUrl": { "type": "string", "maxLength": 600 },
+        "published": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "updatedBy": { "type": "string", "maxLength": 128 }
+      },
+      "required": ["name", "headline", "heroIntro", "aboutLead", "aboutStory", "email", "published", "updatedAt", "updatedBy"]
+    },
+    "Project": {
+      "title": "Project",
+      "description": "Engineering project showcase entry and case study",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "slug": { "type": "string", "minLength": 2, "maxLength": 80, "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+        "title": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "subtitle": { "type": "string", "maxLength": 180 },
+        "shortDescription": { "type": "string", "minLength": 10, "maxLength": 320 },
+        "detailedDescription": { "type": "string", "minLength": 10, "maxLength": 4000 },
+        "problemStatement": { "type": "string", "maxLength": 2000 },
+        "solution": { "type": "string", "maxLength": 2000 },
+        "contribution": { "type": "string", "maxLength": 2000 },
+        "technicalArchitecture": { "type": "string", "maxLength": 2500 },
+        "techStack": { "type": "array" },
+        "features": { "type": "array" },
+        "challenges": { "type": "array" },
+        "outcomes": { "type": "array" },
+        "screenshots": { "type": "array" },
+        "visualizerType": { "type": "string", "enum": ["thermofusion", "securevault", "floatchat", "sar-vision", "architecture"] },
+        "githubUrl": { "type": "string", "maxLength": 500 },
+        "liveDemoUrl": { "type": "string", "maxLength": 500 },
+        "status": { "type": "string", "enum": ["Completed", "In Progress", "Prototype", "Research"] },
+        "year": { "type": "string", "maxLength": 24 },
+        "published": { "type": "boolean" },
+        "featured": { "type": "boolean" },
+        "sortOrder": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "createdBy": { "type": "string", "maxLength": 128 },
+        "updatedBy": { "type": "string", "maxLength": 128 }
+      },
+      "required": ["slug", "title", "shortDescription", "detailedDescription", "techStack", "status", "published", "featured", "sortOrder", "createdAt", "updatedAt", "createdBy", "updatedBy"]
+    },
+    "SkillCategory": {
+      "title": "SkillCategory",
+      "description": "Technical skill directory category",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "minLength": 2, "maxLength": 100 },
+        "description": { "type": "string", "maxLength": 300 },
+        "published": { "type": "boolean" },
+        "sortOrder": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "createdBy": { "type": "string", "maxLength": 128 },
+        "updatedBy": { "type": "string", "maxLength": 128 }
+      },
+      "required": ["name", "published", "sortOrder", "createdAt", "updatedAt", "createdBy", "updatedBy"]
+    },
+    "Skill": {
+      "title": "Skill",
+      "description": "Individual technical skill inside a category",
+      "type": "object",
+      "properties": {
+        "categoryId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "proficiencyNote": { "type": "string", "maxLength": 100 },
+        "published": { "type": "boolean" },
+        "sortOrder": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "createdBy": { "type": "string", "maxLength": 128 },
+        "updatedBy": { "type": "string", "maxLength": 128 }
+      },
+      "required": ["categoryId", "name", "published", "sortOrder", "createdAt", "updatedAt", "createdBy", "updatedBy"]
+    },
+    "Experience": {
+      "title": "Experience",
+      "description": "Work, internship, community, or leadership experience entry",
+      "type": "object",
+      "properties": {
+        "role": { "type": "string", "minLength": 2, "maxLength": 140 },
+        "organization": { "type": "string", "minLength": 2, "maxLength": 160 },
+        "track": { "type": "string", "enum": ["Technical Experience", "Community & Leadership"] },
+        "period": { "type": "string", "minLength": 2, "maxLength": 80 },
+        "statusLabel": { "type": "string", "maxLength": 60 },
+        "location": { "type": "string", "maxLength": 120 },
+        "responsibilities": { "type": "array" },
+        "published": { "type": "boolean" },
+        "featured": { "type": "boolean" },
+        "sortOrder": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "createdBy": { "type": "string", "maxLength": 128 },
+        "updatedBy": { "type": "string", "maxLength": 128 }
+      },
+      "required": ["role", "organization", "track", "period", "responsibilities", "published", "sortOrder", "createdAt", "updatedAt", "createdBy", "updatedBy"]
+    },
+    "Education": {
+      "title": "Education",
+      "description": "Academic degree or diploma entry",
+      "type": "object",
+      "properties": {
+        "institution": { "type": "string", "minLength": 2, "maxLength": 200 },
+        "degree": { "type": "string", "minLength": 2, "maxLength": 160 },
+        "specialization": { "type": "string", "maxLength": 160 },
+        "location": { "type": "string", "maxLength": 120 },
+        "startDate": { "type": "string", "maxLength": 40 },
+        "endDate": { "type": "string", "maxLength": 40 },
+        "grade": { "type": "string", "maxLength": 60 },
+        "description": { "type": "string", "maxLength": 1000 },
+        "logoUrl": { "type": "string", "maxLength": 500 },
+        "published": { "type": "boolean" },
+        "sortOrder": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "createdBy": { "type": "string", "maxLength": 128 },
+        "updatedBy": { "type": "string", "maxLength": 128 }
+      },
+      "required": ["institution", "degree", "endDate", "published", "sortOrder", "createdAt", "updatedAt", "createdBy", "updatedBy"]
+    },
+    "Achievement": {
+      "title": "Achievement",
+      "description": "Verified recognition, hackathon participation, or engagement milestone",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "minLength": 2, "maxLength": 160 },
+        "issuer": { "type": "string", "minLength": 2, "maxLength": 140 },
+        "category": { "type": "string", "maxLength": 80 },
+        "date": { "type": "string", "maxLength": 60 },
+        "description": { "type": "string", "minLength": 5, "maxLength": 1000 },
+        "imageUrl": { "type": "string", "maxLength": 600 },
+        "pdfUrl": { "type": "string", "maxLength": 600 },
+        "credentialId": { "type": "string", "maxLength": 120 },
+        "verificationUrl": { "type": "string", "maxLength": 500 },
+        "published": { "type": "boolean" },
+        "featured": { "type": "boolean" },
+        "sortOrder": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "createdBy": { "type": "string", "maxLength": 128 },
+        "updatedBy": { "type": "string", "maxLength": 128 }
+      },
+      "required": ["title", "issuer", "category", "description", "published", "featured", "sortOrder", "createdAt", "updatedAt", "createdBy", "updatedBy"]
+    },
+    "Certificate": {
+      "title": "Certificate",
+      "description": "Uploaded verified certificate document or image",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "minLength": 2, "maxLength": 160 },
+        "issuer": { "type": "string", "minLength": 2, "maxLength": 140 },
+        "category": { "type": "string", "maxLength": 80 },
+        "date": { "type": "string", "maxLength": 60 },
+        "description": { "type": "string", "maxLength": 1000 },
+        "imageUrl": { "type": "string", "maxLength": 600 },
+        "pdfUrl": { "type": "string", "maxLength": 600 },
+        "credentialId": { "type": "string", "maxLength": 120 },
+        "verificationUrl": { "type": "string", "maxLength": 500 },
+        "published": { "type": "boolean" },
+        "featured": { "type": "boolean" },
+        "sortOrder": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "createdBy": { "type": "string", "maxLength": 128 },
+        "updatedBy": { "type": "string", "maxLength": 128 }
+      },
+      "required": ["title", "issuer", "category", "published", "featured", "sortOrder", "createdAt", "updatedAt", "createdBy", "updatedBy"]
+    },
+    "SocialLink": {
+      "title": "SocialLink",
+      "description": "Verified external professional profile link",
+      "type": "object",
+      "properties": {
+        "platform": { "type": "string", "minLength": 2, "maxLength": 60 },
+        "label": { "type": "string", "minLength": 2, "maxLength": 100 },
+        "url": { "type": "string", "minLength": 5, "maxLength": 500 },
+        "published": { "type": "boolean" },
+        "sortOrder": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "createdBy": { "type": "string", "maxLength": 128 },
+        "updatedBy": { "type": "string", "maxLength": 128 }
+      },
+      "required": ["platform", "label", "url", "published", "sortOrder", "createdAt", "updatedAt", "createdBy", "updatedBy"]
+    },
+    "MediaItem": {
+      "title": "MediaItem",
+      "description": "Uploaded file metadata in Firebase Storage",
+      "type": "object",
+      "properties": {
+        "fileName": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "storagePath": { "type": "string", "minLength": 1, "maxLength": 400 },
+        "url": { "type": "string", "minLength": 5, "maxLength": 1000 },
+        "mimeType": { "type": "string", "maxLength": 100 },
+        "sizeBytes": { "type": "number" },
+        "altText": { "type": "string", "maxLength": 240 },
+        "visibility": { "type": "string", "enum": ["public", "private"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "createdBy": { "type": "string", "maxLength": 128 }
+      },
+      "required": ["fileName", "storagePath", "url", "mimeType", "sizeBytes", "altText", "visibility", "createdAt", "createdBy"]
+    },
+    "ContactMessage": {
+      "title": "ContactMessage",
+      "description": "Inbound visitor inquiry submitted through contact form (PII isolated to admin)",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "minLength": 2, "maxLength": 100 },
+        "email": { "type": "string", "format": "email", "maxLength": 160 },
+        "subject": { "type": "string", "minLength": 2, "maxLength": 160 },
+        "message": { "type": "string", "minLength": 10, "maxLength": 3000 },
+        "status": { "type": "string", "enum": ["unread", "read", "archived"] },
+        "deliveryChannel": { "type": "string", "maxLength": 60 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "email", "subject", "message", "status", "createdAt"]
+    },
+    "SiteSettings": {
+      "title": "SiteSettings",
+      "description": "SEO and portfolio site configuration",
+      "type": "object",
+      "properties": {
+        "siteTitle": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "metaDescription": { "type": "string", "minLength": 10, "maxLength": 300 },
+        "canonicalUrl": { "type": "string", "maxLength": 300 },
+        "contactEnabled": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "updatedBy": { "type": "string", "maxLength": 128 }
+      },
+      "required": ["siteTitle", "metaDescription", "contactEnabled", "updatedAt", "updatedBy"]
+    },
+    "AuditLog": {
+      "title": "AuditLog",
+      "description": "Immutable administrative change log",
+      "type": "object",
+      "properties": {
+        "action": { "type": "string", "minLength": 2, "maxLength": 80 },
+        "collectionName": { "type": "string", "minLength": 2, "maxLength": 80 },
+        "documentId": { "type": "string", "maxLength": 128 },
+        "summary": { "type": "string", "maxLength": 300 },
+        "actorUid": { "type": "string", "maxLength": 128 },
+        "actorEmail": { "type": "string", "maxLength": 160 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["action", "collectionName", "documentId", "summary", "actorUid", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/profile/{profileId}": {
+      "schema": { "$ref": "#/entities/Profile" },
+      "description": "Public portfolio identity and editorial copy"
+    },
+    "/projects/{projectId}": {
+      "schema": { "$ref": "#/entities/Project" },
+      "description": "Engineering portfolio projects and case studies"
+    },
+    "/skillCategories/{categoryId}": {
+      "schema": { "$ref": "#/entities/SkillCategory" },
+      "description": "Ordered skill directory categories"
+    },
+    "/skills/{skillId}": {
+      "schema": { "$ref": "#/entities/Skill" },
+      "description": "Individual technical skills linked to categories"
+    },
+    "/experiences/{experienceId}": {
+      "schema": { "$ref": "#/entities/Experience" },
+      "description": "Internships, community engineering, and leadership timeline"
+    },
+    "/education/{educationId}": {
+      "schema": { "$ref": "#/entities/Education" },
+      "description": "Academic degrees and diplomas"
+    },
+    "/achievements/{achievementId}": {
+      "schema": { "$ref": "#/entities/Achievement" },
+      "description": "Verified achievements and technical recognitions"
+    },
+    "/certificates/{certificateId}": {
+      "schema": { "$ref": "#/entities/Certificate" },
+      "description": "Uploaded verified certificates"
+    },
+    "/socialLinks/{linkId}": {
+      "schema": { "$ref": "#/entities/SocialLink" },
+      "description": "Verified external social and developer profiles"
+    },
+    "/media/{mediaId}": {
+      "schema": { "$ref": "#/entities/MediaItem" },
+      "description": "Uploaded media registry with public/private visibility separation"
+    },
+    "/contactMessages/{messageId}": {
+      "schema": { "$ref": "#/entities/ContactMessage" },
+      "description": "Visitor contact submissions accessible only by authorized administrators"
+    },
+    "/siteSettings/{settingId}": {
+      "schema": { "$ref": "#/entities/SiteSettings" },
+      "description": "Site SEO and administrative settings"
+    },
+    "/auditLogs/{logId}": {
+      "schema": { "$ref": "#/entities/AuditLog" },
+      "description": "Append-only administrative audit logs"
+    }
+  }
+}

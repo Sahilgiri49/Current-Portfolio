@@ -1,0 +1,10 @@
+{
+  "projectId": "sahil-folio",
+  "appId": "1:940843556098:web:0ce35fe3735bcb39f8761b",
+  "apiKey": "AIzaSyAV9N1c8OEiufqM6tJboMrTA2Uhi87HI-A",
+  "authDomain": "sahil-folio.firebaseapp.com",
+  "firestoreDatabaseId": "(default)",
+  "storageBucket": "sahil-folio.firebasestorage.app",
+  "messagingSenderId": "940843556098",
+  "measurementId": "G-05LH04RD24"
+}
