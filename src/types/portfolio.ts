@@ -90,6 +90,10 @@ export interface ExperienceItem {
   statusLabel: string;
   location: string;
   responsibilities: string[];
+  imageUrl?: string;
+  imagePosition?: string;
+  referenceUrl?: string;
+  referenceLabel?: string;
   published: boolean;
   featured: boolean;
   sortOrder: number;
@@ -110,6 +114,8 @@ export interface EducationItem {
   grade: string;
   description: string;
   logoUrl: string;
+  backgroundImageUrl?: string;
+  imagePosition?: string;
   published: boolean;
   sortOrder: number;
   createdAt?: string;

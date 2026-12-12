@@ -9,6 +9,7 @@ import {
   sanitizeUrl,
 } from '../../src/lib/validation/schemas';
 import { ContactRateLimiter } from '../../src/lib/email/rateLimiter';
+import { SEED_PROJECTS } from '../../src/data/seedPortfolio';
 
 test('URL sanitizer permits https, http, mailto, and relative paths while blocking javascript/data XSS', () => {
   assert.equal(isSafeUrl('https://github.com/Sahilgiri49'), true);
@@ -82,4 +83,33 @@ test('ContactRateLimiter blocks duplicate submissions and enforces sliding-windo
 
   // After window passes, requests succeed again
   assert.equal(limiter.evaluate('1.2.3.4', fp3, t0 + 65_000).allowed, true);
+});
+
+test('SEED_PROJECTS provides distinct valid GitHub repository and Live Demo URLs for all 4 projects', () => {
+  assert.equal(SEED_PROJECTS.length, 4);
+  const expected: Record<string, { githubUrl: string; liveDemoUrl: string }> = {
+    thermofusion: {
+      githubUrl: 'https://github.com/enkryptia2k26/ThermoFusion',
+      liveDemoUrl: 'https://thermofusionsih25.vercel.app/',
+    },
+    securevault: {
+      githubUrl: 'https://github.com/Sahilgiri49/securevalt',
+      liveDemoUrl: 'https://securevalt.vercel.app/',
+    },
+    floatchat: {
+      githubUrl: 'https://github.com/enkryptia2k26/FloatChat-SIH',
+      liveDemoUrl: 'https://floatchatsih.onrender.com/',
+    },
+    'sar-vision': {
+      githubUrl: 'https://github.com/Sahilgiri49/SAR-vision',
+      liveDemoUrl: 'https://sahilgiri49.github.io/SAR-vision/',
+    },
+  };
+
+  for (const project of SEED_PROJECTS) {
+    const target = expected[project.slug];
+    assert.ok(target, `Unexpected project slug: ${project.slug}`);
+    assert.equal(sanitizeUrl(project.githubUrl), target.githubUrl);
+    assert.equal(sanitizeUrl(project.liveDemoUrl), target.liveDemoUrl);
+  }
 });

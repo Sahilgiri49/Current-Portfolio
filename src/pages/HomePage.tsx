@@ -18,7 +18,7 @@ export function HomePage() {
   const location = useLocation();
 
   usePageMetadata({
-    title: data.siteSettings.siteTitle || 'Sahil Giri — Software Developer | Backend, AI & Cloud',
+    title: data.siteSettings.siteTitle || 'Sahil Giri',
     description:
       data.siteSettings.metaDescription ||
       'Portfolio of Sahil Giri — Computer Engineering student and Software Developer building Python backend systems, AI workflows, and cloud software.',

@@ -1,7 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { existsSync } from 'node:fs';
+import { resolve } from 'node:path';
 import { getBentoContainerClass, getBentoTileLayout } from '../../src/components/ui/galleryLayout';
-import { SEED_ACHIEVEMENTS } from '../../src/data/seedPortfolio';
+import { SEED_ACHIEVEMENTS, SEED_EDUCATION } from '../../src/data/seedPortfolio';
 import { sanitizeUrl } from '../../src/lib/validation/schemas';
 
 test('getBentoTileLayout fills 8/8 desktop grid cells with zero gaps for 4 items', () => {
@@ -36,8 +38,23 @@ test('all 4 SEED_ACHIEVEMENTS provide valid photo URLs, headings, and hover bios
     assert.ok(item.description.trim().length > 20, `Missing hover bio for ${item.id}`);
     const safeUrl = sanitizeUrl(item.imageUrl);
     assert.ok(
-      safeUrl.startsWith('https://media.licdn.com/'),
-      `Expected LinkedIn CDN image URL for ${item.id}, got "${safeUrl}"`
+      safeUrl.startsWith('https://') || safeUrl.startsWith('/assets/'),
+      `Expected valid HTTPS or local asset URL for ${item.id}, got "${safeUrl}"`
+    );
+    if (safeUrl.startsWith('/assets/')) {
+      const diskPath = resolve(process.cwd(), 'public', safeUrl.slice(1));
+      assert.equal(existsSync(diskPath), true, `Local asset missing on disk: ${diskPath}`);
+    }
+  }
+});
+
+test('all SEED_EDUCATION entries provide valid campus background images', () => {
+  assert.equal(SEED_EDUCATION.length, 2);
+  for (const edu of SEED_EDUCATION) {
+    const safeUrl = sanitizeUrl(edu.backgroundImageUrl ?? '');
+    assert.ok(
+      safeUrl.startsWith('https://') || safeUrl.startsWith('/assets/'),
+      `Expected valid backgroundImageUrl for ${edu.id}, got "${safeUrl}"`
     );
   }
 });
